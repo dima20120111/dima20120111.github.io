@@ -1,0 +1,80 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.card {
+    background-color: hsl(0, 0%, 12%);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 380px;
+    width: 100%;
+    color: hsl(0, 0%, 100%);
+}
+
+.card__avatar {
+    width: 30%;
+    border-radius: 50%;
+    margin-bottom: 5%;
+}
+
+.card__name {
+    margin-bottom: 8px;
+}
+
+.card__location {
+    color: hsl(75, 94%, 57%);
+    margin-bottom: 10%;
+}
+
+.card__bio {
+    opacity: 60%;
+}
+
+.card__links ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card__link {
+    display: block;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card__link:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+}
+
+
+
+@media (max-width: 375px) {
+  .card {
+    padding: 24px; 
+    margin: 20px;  
+  }
+
+  .card__name {
+    font-size: 20px; 
+  }
+
+  .card__link {
+    padding: 10px;
+  }
+}
